@@ -1,0 +1,10 @@
+[Unit]
+Description=Messages Box Queue Sender
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=__WORKDIR__
+EnvironmentFile=-/etc/messages-box-server.env
+ExecStart=__BUN_BIN__ run src/cli.ts --queue

@@ -1,0 +1,9 @@
+[Unit]
+Description=Messages Box Scheduled Push Timer
+
+[Timer]
+OnCalendar=__ON_CALENDAR__
+Persistent=true
+
+[Install]
+WantedBy=timers.target

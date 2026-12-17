@@ -1,0 +1,15 @@
+[Unit]
+Description=Messages Box HTTP API Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=__WORKDIR__
+EnvironmentFile=-/etc/messages-box-server.env
+ExecStart=__BUN_BIN__ run src/index.ts
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
