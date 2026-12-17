@@ -8,7 +8,7 @@ plugins {
 
 android {
     namespace = "com.add2ws.messagesbox"
-    compileSdk = 36
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
@@ -19,7 +19,7 @@ android {
 
     defaultConfig {
         applicationId = "com.add2ws.messagesbox"
-        minSdk = flutter.minSdkVersion
+        minSdk = 24
         targetSdk = 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName
