@@ -63,3 +63,4 @@ server/messages/failed/
 server/node_modules/
 server/dist/
 server/*.log
+.dsh-go/
